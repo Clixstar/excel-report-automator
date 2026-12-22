@@ -1,0 +1,263 @@
+Order ID,Order Date,Customer,Region,Category,Product,Quantity,Unit Price,Status
+ORD-1180,"Nov 11, 2026",North End Grocer,Quebec,BAKERY,Butter Croissant 4pk,19,8.25,Completed
+ORD-1024,10/10/2026,Maple Street Deli,British Columbia,Gift Boxes,Holiday Gift Crate,4,$49.00,Completed
+ORD-1192,2026-01-25,Cedar & Pine,Quebec,Beverages,Maple Coffee Beans 1kg,15,$24.50,Completed
+ORD-1139,01-Apr-2026,Riverside Co-op,Ontario,Beverages,Herbal Tea Sampler,16,14.00,Completed
+ORD-1178,"Sep 24, 2026",North End Grocer  ,Alberta,Gift Boxes,Coffee Lover Box,16,$38.50,Completed
+ORD-1073,"Feb 28, 2026",Summit Foods,Atlantic,Gift Boxes,Holiday Gift Crate,5,CAD 49.00,Completed
+ORD-1046,2026/04/19,Cedar & Pine,British Columbia,Pantry,Wildflower Honey,11,12.40,Completed
+ORD-1226,07-Feb-2026,North End Grocer,Ontario,Beverages,Herbal Tea Sampler,1,14.00,completed
+ORD-1113,2026/08/16,Union Station Kiosk,British Columbia,Pantry,Wildflower Honey,2,CAD 12.40,Completed
+ORD-1125,03-Aug-2026,Maple Street Deli,Quebec, bakery ,Sourdough Loaf,11,7.50,Cancelled
+ORD-1149,"Oct 06, 2026",Harbour Cafe,British Columbia,Gift Boxes,Coffee Lover Box,8,38.50,Completed
+ORD-1099,2026-10-14,Cedar & Pine,Alberta,Gift Boxes,Coffee Lover Box,5,$38.50,Pending
+ORD-1210,07/21/2026,North End Grocer,quebec,PANTRY,Wildflower Honey,15,12.40,Completed
+ORD-1016,2026-05-08,Cedar & Pine,Atlantic,Beverages,Herbal Tea Sampler,18,14.00,Completed
+ORD-1145,03/26/2026,Birchwood Bakery,alberta,Pantry,Pasta Variety Pack,15,13.20,Completed
+ORD-1054,2026/11/17,Lakeside Market,Quebec, kitchenware ,Ceramic Mug,14,CAD 15.00,Completed
+ORD-1070,2026-06-01,Maple Street Deli,Ontario,Beverages,Sparkling Water 12pk,13,9.75,Completed
+ORD-1218,10/27/2026,Union Station Kiosk,Ontario, bakery ,Sourdough Loaf,4,7.50,Completed
+ORD-1141,2026/04/09,Riverside Co-op,Alberta,Bakery,Blueberry Muffins 6pk, 13 ,$11.00,Completed
+ORD-1095,2026-02-07,Old Mill Inn,british columbia,Pantry,Wildflower Honey,15,12.40,Completed
+ORD-1083,"Aug 21, 2026",North End Grocer  ,British Columbia,Gift Boxes,Coffee Lover Box,4,$38.50,Completed
+ORD-1117,2026/06/13,Lakeside Market,British Columbia, pantry ,Pasta Variety Pack,3,13.20,Pending
+ORD-1035,08-Oct-2026,Maple Street Deli,British Columbia,Gift Boxes,Holiday Gift Crate,16,49.00,Completed
+ORD-1194,04/20/2026,Union Station Kiosk,alberta,Gift Boxes,Holiday Gift Crate,5,49.00,Cancelled
+ORD-1101,"Nov 16, 2026",Birchwood Bakery,Quebec,Bakery,Blueberry Muffins 6pk,15,11.00,Completed
+ORD-1238,2026-06-14,Summit Foods,Quebec, pantry ,Pasta Variety Pack,14,$13.20,Cancelled
+ORD-1103,2026/11/25,Summit Foods,british columbia,Gift Boxes,Coffee Lover Box,18,$38.50,Completed
+ORD-1227,11/01/2026,Cedar & Pine,Alberta,Kitchenware,French Press,1,$32.00,Completed
+ORD-1093,02/28/2026,North End Grocer,Quebec, kitchenware ,Ceramic Mug,12,$15.00,Completed
+ORD-1224,2026-02-09,North End Grocer,British Columbia,Bakery,Butter Croissant 4pk,11,$8.25,Completed
+ORD-1004,2026-11-18,North End Grocer,Quebec,KITCHENWARE,French Press,19,32.00,Completed
+ORD-1066,09/07/2026,North End Grocer,British Columbia,Kitchenware,Ceramic Mug,20,15.00,Completed
+ORD-1061,"Aug 30, 2026",Maple Street Deli,Atlantic, bakery ,Butter Croissant 4pk,18,8.25,Completed
+ORD-1064,2026/03/19,Birchwood Bakery  ,Ontario,Gift Boxes,Holiday Gift Crate,5,$49.00,Pending
+ORD-1138,01-Sep-2026,Harbour Cafe,Ontario,Gift Boxes,Holiday Gift Crate,10,$49.00,Completed
+ORD-1037,"Jul 19, 2026",Union Station Kiosk,British Columbia,KITCHENWARE,Ceramic Mug,19,$15.00,Completed
+ORD-1190,2026/07/12,North End Grocer,British Columbia,Gift Boxes,Holiday Gift Crate,3,$49.00,Completed
+ORD-1075,2026-06-04,Union Station Kiosk,alberta,Gift Boxes,Holiday Gift Crate,5,$49.00,Completed
+ORD-1158,"Jun 18, 2026",Birchwood Bakery,British Columbia,Bakery,Butter Croissant 4pk,19,8.25,Completed
+ORD-1220,2026-10-05,Old Mill Inn,Atlantic,PANTRY,Maple Syrup 500ml,16,CAD 16.95,Completed
+ORD-1013,2026-09-22,Harbour Cafe,Atlantic,Gift Boxes,Holiday Gift Crate,8,CAD 49.00,Completed
+ORD-1214,2026-02-03,Old Mill Inn,british columbia,Bakery,Blueberry Muffins 6pk,15,CAD 11.00,Completed
+ORD-1225,"Jan 25, 2026",Old Mill Inn,Alberta,Gift Boxes,Coffee Lover Box,14,$38.50,Completed
+ORD-1162,2026/07/23,Harbour Cafe  ,Quebec, beverages ,Herbal Tea Sampler,13,CAD 14.00,Completed
+ORD-1009,02-Oct-2026,Summit Foods,alberta,Pantry,Pasta Variety Pack,11,13.20,Completed
+ORD-1115,"Feb 09, 2026",Birchwood Bakery,British Columbia,Kitchenware,Ceramic Mug,17,$15.00,Completed
+ORD-1177,"Oct 29, 2026",Lakeside Market,Alberta,KITCHENWARE,Ceramic Mug,12,$15.00,Completed
+ORD-1094,16-Oct-2026,Maple Street Deli,British Columbia,Kitchenware,French Press,19,$32.00,Cancelled
+ORD-1051,23-Oct-2026,Old Mill Inn,quebec,BEVERAGES,Maple Coffee Beans 1kg,5,24.50,Cancelled
+ORD-1123,29-May-2026,Riverside Co-op,Ontario,Pantry,Wildflower Honey,8,$12.40,Completed
+ORD-1089,"Oct 31, 2026",Lakeside Market,ontario,Gift Boxes,Coffee Lover Box,2,$38.50,Completed
+ORD-1148,10/04/2026,Harbour Cafe,Alberta,Bakery,Blueberry Muffins 6pk,12,11.00,Completed
+ORD-1030,2026/06/19,Cedar & Pine,Alberta,Kitchenware,French Press,4,32.00,Completed
+ORD-1111,2026-05-27,Union Station Kiosk,Alberta,Pantry,Maple Syrup 500ml,11,16.95,Completed
+ORD-1060,2026-01-08,Maple Street Deli,Ontario,Kitchenware,French Press,3,$32.00,Completed
+ORD-1193,04-Jun-2026,Cedar & Pine,quebec,BAKERY,Butter Croissant 4pk,3,8.25,completed
+,2026-03-04,Harbour Cafe,Ontario,Bakery,Sourdough Loaf,3,7.50,Completed
+ORD-1126,2026-08-23,Maple Street Deli,Alberta,BAKERY,Sourdough Loaf,19,7.50,Completed
+,,,,,,,,
+ORD-1223,2026/04/01,Old Mill Inn,Atlantic,BEVERAGES,Sparkling Water 12pk,19,9.75,Completed
+ORD-1038,"Apr 23, 2026",Birchwood Bakery,British Columbia,GIFT BOXES,Holiday Gift Crate,9,49.00,Completed
+ORD-1151,2026/01/29,Lakeside Market,Atlantic,Bakery,Blueberry Muffins 6pk,10,11.00,Completed
+ORD-1072,2026/03/31,Birchwood Bakery,British Columbia,Bakery,Sourdough Loaf,18,$7.50,Completed
+ORD-1185,2026/04/23,Summit Foods,Alberta, pantry ,Maple Syrup 500ml,9,16.95,Completed
+ORD-1089,"Oct 31, 2026",Lakeside Market,ontario,Gift Boxes,Coffee Lover Box,2,$38.50,Completed
+ORD-1040,2026/08/04,Harbour Cafe,British Columbia,PANTRY,Maple Syrup 500ml,16,$16.95,Completed
+ORD-1240,2026/07/04,Birchwood Bakery,Ontario,Bakery,Butter Croissant 4pk,12,$8.25,Completed
+ORD-1029,2026/04/08,Cedar & Pine,Atlantic,Pantry,Maple Syrup 500ml,14,16.95,Completed
+ORD-1032,28-Mar-2026,Harbour Cafe  ,Quebec,BEVERAGES,Herbal Tea Sampler,17,$14.00,Cancelled
+ORD-1080,2026-09-01,Summit Foods,Quebec,Gift Boxes,Coffee Lover Box,17,$38.50,cancelled
+ORD-1237,18-May-2026,Cedar & Pine,Alberta, pantry ,Maple Syrup 500ml,11,16.95,Completed
+ORD-1205,03-Aug-2026,Harbour Cafe,Ontario, bakery ,Butter Croissant 4pk,8,$8.25,Completed
+ORD-1199,"Oct 19, 2026",Harbour Cafe,ontario,Gift Boxes,Coffee Lover Box,18,$38.50,Completed
+ORD-1042,2026-02-28,Cedar & Pine  ,Atlantic,Bakery,Butter Croissant 4pk,4,8.25,Cancelled
+ORD-1211,"Oct 02, 2026",Old Mill Inn  ,ontario, pantry ,Maple Syrup 500ml,15,16.95,Completed
+ORD-1048,06/30/2026,Lakeside Market,Quebec,GIFT BOXES,Coffee Lover Box,10,38.50,Completed
+,,,,,,,,
+,,,,,,,,
+ORD-1005,2026-03-25,Maple Street Deli,Quebec,Pantry,Wildflower Honey,7,$12.40,Completed
+ORD-1098,26-May-2026,Union Station Kiosk,Quebec,PANTRY,Pasta Variety Pack,20,$13.20,completed
+ORD-1159,2026-03-13,Union Station Kiosk,Ontario,Kitchenware,French Press,6,32.00,pending
+ORD-1184,2026/01/05,Birchwood Bakery,Alberta,Gift Boxes,Holiday Gift Crate,7,$49.00,completed
+ORD-1140,09/10/2026,Lakeside Market  ,British Columbia,Bakery,Blueberry Muffins 6pk,15,$11.00,Completed
+ORD-1052,2026/08/15,Cedar & Pine,Atlantic,Pantry,Pasta Variety Pack,14,$13.20,Completed
+ORD-1055,"May 28, 2026",Union Station Kiosk,Atlantic,Gift Boxes,Holiday Gift Crate,15,$49.00,completed
+ORD-1107,"Jan 09, 2026",North End Grocer,British Columbia,KITCHENWARE,Ceramic Mug,5,$15.00,Completed
+ORD-1221,06/15/2026,Union Station Kiosk,Atlantic,Beverages,Maple Coffee Beans 1kg,5,24.50,Cancelled
+ORD-1142,2026/08/17,Maple Street Deli,British Columbia,PANTRY,Wildflower Honey,10,$12.40,Cancelled
+ORD-1244,2026-07-02,North End Grocer,Ontario,Bakery,Sourdough Loaf,0,7.50,Completed
+ORD-1012,"Oct 09, 2026",Union Station Kiosk,Atlantic,Bakery,Butter Croissant 4pk,17,8.25,Cancelled
+,,,,,,,,
+ORD-1021,02/07/2026,Summit Foods,Ontario,Kitchenware,Ceramic Mug,17,$15.00,Completed
+ORD-1074,05/15/2026,Cedar & Pine,Atlantic,Kitchenware,French Press,12,32.00,Completed
+ORD-1022,2026-09-28,Lakeside Market,Quebec,Beverages,Sparkling Water 12pk,18,9.75,Completed
+ORD-1216,09/03/2026,Harbour Cafe,Atlantic,Beverages,Maple Coffee Beans 1kg,9,24.50,Completed
+ORD-1177,"Oct 29, 2026",Lakeside Market,Alberta,KITCHENWARE,Ceramic Mug,12,$15.00,Completed
+ORD-1204,2026/05/11,Lakeside Market,Ontario,BEVERAGES,Sparkling Water 12pk,4,$9.75,completed
+ORD-1001,11/24/2026,Union Station Kiosk  ,Ontario,BEVERAGES,Maple Coffee Beans 1kg,9,CAD 24.50,Completed
+ORD-1008,2026/02/26,Summit Foods,Alberta,BAKERY,Blueberry Muffins 6pk, 6 ,$11.00,Completed
+ORD-1179,03/26/2026,Lakeside Market,Alberta,Bakery,Blueberry Muffins 6pk,6,$11.00,Pending
+ORD-1136,06/27/2026,Old Mill Inn,British Columbia,Gift Boxes,Coffee Lover Box,16,38.50,completed
+ORD-1146,14-Oct-2026,North End Grocer,Quebec,Gift Boxes,Coffee Lover Box,1,$38.50,Completed
+ORD-1081,"Sep 03, 2026",Old Mill Inn,Ontario,GIFT BOXES,Coffee Lover Box,4,$38.50,Completed
+ORD-1043,2026/02/22,Riverside Co-op  ,British Columbia,Pantry,Pasta Variety Pack,20,CAD 13.20,Completed
+ORD-1063,"Jun 14, 2026",Union Station Kiosk,alberta, bakery ,Blueberry Muffins 6pk,8,11.00,Cancelled
+ORD-1011,2026/07/05,Summit Foods,Ontario,Pantry,Maple Syrup 500ml,2,16.95,Completed
+ORD-1169,2026-10-12,Harbour Cafe,Ontario,Kitchenware,French Press,4,32.00,completed
+ORD-1024,10/10/2026,Maple Street Deli,British Columbia,Gift Boxes,Holiday Gift Crate,4,$49.00,Completed
+ORD-1215,07/15/2026,Cedar & Pine,Alberta, gift boxes ,Holiday Gift Crate,12,$49.00,Completed
+ORD-1041,"Jan 11, 2026",Riverside Co-op,Atlantic,Kitchenware,Ceramic Mug,8,$15.00,Completed
+ORD-1008,2026/02/26,Summit Foods,Alberta,BAKERY,Blueberry Muffins 6pk, 6 ,$11.00,Completed
+ORD-1059,08/15/2026,Old Mill Inn,Alberta,Beverages,Maple Coffee Beans 1kg,9,CAD $24.50,Pending
+ORD-1203,2026/03/02,Harbour Cafe,Atlantic,BEVERAGES,Herbal Tea Sampler,14,$14.00,Completed
+ORD-1161,"May 21, 2026",Cedar & Pine,quebec,Kitchenware,French Press,1,$32.00,Pending
+ORD-1157,2026-06-13,Old Mill Inn,Quebec,Bakery,Butter Croissant 4pk,11,$8.25,Completed
+ORD-1243,sometime in June,Cedar & Pine,Ontario,Gift Boxes,Coffee Lover Box,2,38.50,Completed
+ORD-1018,22-Apr-2026,Harbour Cafe,Atlantic,BEVERAGES,Sparkling Water 12pk,18,9.75,Completed
+ORD-1020,14-May-2026,Harbour Cafe,British Columbia,Bakery,Blueberry Muffins 6pk,11,11.00,Completed
+ORD-1241,2026-04-10,Summit Foods,Quebec,Pantry,Maple Syrup 500ml,two,16.95,Completed
+ORD-1127,"May 16, 2026",Summit Foods,Atlantic,PANTRY,Wildflower Honey,12,CAD 12.40,Completed
+ORD-1201,06/17/2026,Harbour Cafe,Ontario,GIFT BOXES,Holiday Gift Crate,10,$49.00,Completed
+ORD-1053,"Oct 10, 2026",Birchwood Bakery  ,Alberta,Beverages,Maple Coffee Beans 1kg,1,$24.50,Completed
+ORD-1186,07/07/2026,Harbour Cafe,Ontario,Kitchenware,Ceramic Mug,15,15.00,Pending
+ORD-1068,11/14/2026,Birchwood Bakery,British Columbia,Bakery,Butter Croissant 4pk,19,8.25,Completed
+ORD-1229,2026-11-17,Union Station Kiosk,British Columbia, kitchenware ,French Press,7,$32.00,Completed
+ORD-1195,15-Feb-2026,Old Mill Inn  ,Quebec,BEVERAGES,Maple Coffee Beans 1kg,11,CAD 24.50,Completed
+ORD-1112,2026-07-08,Maple Street Deli,Quebec,Kitchenware,French Press,3,CAD $32.00,Completed
+ORD-1135,2026-09-03,Lakeside Market,Atlantic,Pantry,Pasta Variety Pack,9,13.20,Completed
+ORD-1129,03/12/2026,Union Station Kiosk,atlantic,Pantry,Wildflower Honey,17,12.40,Completed
+ORD-1050,06-Mar-2026,Birchwood Bakery,Alberta,Gift Boxes,Holiday Gift Crate,1,49.00,Cancelled
+ORD-1217,06-Oct-2026,Maple Street Deli  ,quebec,Gift Boxes,Coffee Lover Box,19,CAD 38.50,Pending
+ORD-1019,2026-11-01,Union Station Kiosk,Atlantic,Beverages,Sparkling Water 12pk,8,9.75,Completed
+ORD-1014,02/06/2026,Union Station Kiosk,Atlantic,Kitchenware,Ceramic Mug,9,$15.00,Completed
+ORD-1152,"May 21, 2026",Summit Foods,Ontario,Beverages,Sparkling Water 12pk,19,9.75,Completed
+ORD-1031,2026-03-31,Birchwood Bakery,Quebec,Kitchenware,French Press,13,32.00,Pending
+ORD-1119,2026-09-03,Riverside Co-op,British Columbia,KITCHENWARE,French Press,14,$32.00,Cancelled
+ORD-1230,"Nov 25, 2026",Maple Street Deli,alberta,Kitchenware,French Press,6,$32.00,Completed
+ORD-1189,01/31/2026,Birchwood Bakery,British Columbia,PANTRY,Pasta Variety Pack,5,13.20,Completed
+ORD-1208,"Jun 07, 2026",Harbour Cafe,Ontario,Beverages,Maple Coffee Beans 1kg,17,$24.50,Completed
+ORD-1085,2026/11/04,Riverside Co-op,Alberta, pantry ,Wildflower Honey,4,$12.40,Cancelled
+ORD-1171,2026/07/04,Old Mill Inn,ontario, pantry ,Maple Syrup 500ml,16,$16.95,Cancelled
+ORD-1232,2026-09-01,Old Mill Inn,Ontario,Kitchenware,Ceramic Mug,16,15.00,Completed
+ORD-1236,20-Oct-2026,Riverside Co-op,Atlantic,Kitchenware,French Press, 2 ,CAD 32.00,Completed
+ORD-1091,"Feb 09, 2026",Lakeside Market,Alberta,Pantry,Pasta Variety Pack,14,$13.20,Cancelled
+ORD-1163,"Jan 29, 2026",Summit Foods,British Columbia,Beverages,Sparkling Water 12pk,6,CAD 9.75,Completed
+ORD-1023,2026-04-15,Lakeside Market,Alberta,PANTRY,Pasta Variety Pack,16,$13.20,Completed
+ORD-1086,2026-08-08,Lakeside Market,British Columbia, kitchenware ,Ceramic Mug,20,$15.00,Completed
+ORD-1155,14-Oct-2026,Birchwood Bakery,Ontario,Bakery,Butter Croissant 4pk,7,$8.25,Completed
+ORD-1233,"Mar 27, 2026",Old Mill Inn,Alberta,BAKERY,Sourdough Loaf,5,7.50,Completed
+ORD-1172,2026/08/09,Riverside Co-op,Quebec,Kitchenware,Ceramic Mug,10,$15.00,Completed
+ORD-1033,"Feb 07, 2026",North End Grocer,quebec,Gift Boxes,Coffee Lover Box,19,38.50,Completed
+ORD-1121,02/10/2026,Old Mill Inn,Atlantic,Pantry,Maple Syrup 500ml,18,16.95,Completed
+ORD-1025,21-Jan-2026,Cedar & Pine,Alberta,Pantry,Maple Syrup 500ml,8,16.95,Completed
+ORD-1173,"Oct 22, 2026",Summit Foods  ,Atlantic,Bakery,Butter Croissant 4pk,13,8.25,Completed
+ORD-1047,01-Sep-2026,Summit Foods,Quebec, gift boxes ,Coffee Lover Box,1,38.50,Completed
+ORD-1143,2026/06/09,Riverside Co-op,Quebec, beverages ,Sparkling Water 12pk,10,$9.75,Completed
+ORD-1044,"Aug 10, 2026",Summit Foods,Atlantic, pantry ,Pasta Variety Pack,15,$13.20,Completed
+ORD-1188,30-Sep-2026,North End Grocer,British Columbia,Pantry,Pasta Variety Pack,18,$13.20,Completed
+ORD-1130,"Jun 22, 2026",Maple Street Deli,British Columbia,Kitchenware,French Press,19,$32.00,Completed
+ORD-1092,"Jul 05, 2026",Cedar & Pine,atlantic,Beverages,Herbal Tea Sampler,4,14.00,Completed
+ORD-1215,07/15/2026,Cedar & Pine,Alberta, gift boxes ,Holiday Gift Crate,12,$49.00,Completed
+ORD-1137,2026-09-29,Summit Foods,alberta,Bakery,Blueberry Muffins 6pk,8,CAD 11.00,Completed
+ORD-1057,16-Feb-2026,Union Station Kiosk,Quebec,Gift Boxes,Coffee Lover Box,14,38.50,Completed
+ORD-1088,"Nov 13, 2026",Summit Foods,Alberta,Beverages,Sparkling Water 12pk,3,$9.75,Completed
+ORD-1187,13-Aug-2026,Cedar & Pine,Atlantic,Beverages,Maple Coffee Beans 1kg,7,$24.50,Cancelled
+ORD-1147,08/30/2026,Union Station Kiosk,Alberta,Beverages,Herbal Tea Sampler,14,14.00,Completed
+ORD-1213,02/22/2026,Old Mill Inn,Alberta,BAKERY,Sourdough Loaf,1,7.50,completed
+ORD-1010,11/17/2026,Harbour Cafe,Quebec, pantry ,Pasta Variety Pack,17,13.20,Cancelled
+ORD-1100,2026/03/12,Lakeside Market,atlantic,Bakery,Sourdough Loaf,10,$7.50,Completed
+ORD-1181,07-Jul-2026,Old Mill Inn,Alberta,Pantry,Maple Syrup 500ml,15,16.95,Completed
+ORD-1108,2026-10-06,Riverside Co-op,British Columbia,Kitchenware,Ceramic Mug,13,$15.00,Completed
+ORD-1192,2026-01-25,Cedar & Pine,Quebec,Beverages,Maple Coffee Beans 1kg,15,$24.50,Completed
+ORD-1076,"Oct 04, 2026",Cedar & Pine,british columbia,Gift Boxes,Holiday Gift Crate,14,$49.00,Completed
+ORD-1128,"Nov 16, 2026",Old Mill Inn,British Columbia,Kitchenware,Ceramic Mug,5,$15.00,completed
+ORD-1191,"Jul 03, 2026",Old Mill Inn,Alberta,Beverages,Sparkling Water 12pk,13,9.75,Completed
+ORD-1007,2026/08/23,Lakeside Market,Atlantic,Bakery,Butter Croissant 4pk,5,8.25,completed
+ORD-1036,06/21/2026,Summit Foods,Quebec, pantry ,Pasta Variety Pack,3,$13.20,Completed
+ORD-1067,2026-03-27,Lakeside Market,British Columbia, pantry ,Maple Syrup 500ml,2,$16.95,Completed
+ORD-1082,2026/11/02,Cedar & Pine,Ontario,Kitchenware,French Press,15,32.00,Pending
+ORD-1209,2026/07/10,Lakeside Market,alberta,GIFT BOXES,Holiday Gift Crate,19,49.00,Completed
+ORD-1104,2026-04-24,Harbour Cafe,British Columbia,Gift Boxes,Coffee Lover Box,1,38.50,Completed
+ORD-1239,03/23/2026,Cedar & Pine,Atlantic,Beverages,Herbal Tea Sampler,17,$14.00,Completed
+ORD-1015,2026-08-05,Summit Foods,British Columbia,Gift Boxes,Coffee Lover Box,2,$38.50,Completed
+ORD-1062,2026/09/17,Riverside Co-op,Alberta,Pantry,Maple Syrup 500ml,10,$16.95,Completed
+ORD-1133,01-Feb-2026,Summit Foods,Alberta,Bakery,Blueberry Muffins 6pk,7,$11.00,Pending
+ORD-1039,07/21/2026,Riverside Co-op,quebec,Kitchenware,Ceramic Mug,3,$15.00,Completed
+ORD-1049,29-Oct-2026,Harbour Cafe,Quebec, kitchenware ,French Press,4,32.00,Completed
+ORD-1202,03/03/2026,Lakeside Market,British Columbia,Beverages,Sparkling Water 12pk,5,9.75,Completed
+,,,,,,,,
+ORD-1231,"Feb 19, 2026",Summit Foods,Atlantic,Beverages,Sparkling Water 12pk,12,$9.75,Pending
+ORD-1168,21-Nov-2026,North End Grocer,Ontario,BAKERY,Blueberry Muffins 6pk,13,$11.00,Completed
+ORD-1067,2026-03-27,Lakeside Market,British Columbia, pantry ,Maple Syrup 500ml,2,$16.95,Completed
+ORD-1196,04/20/2026,Riverside Co-op,ontario,BAKERY,Butter Croissant 4pk,20,$8.25,Completed
+ORD-1242,2026-05-11,Old Mill Inn,Alberta,Beverages,Herbal Tea Sampler,4,n/a,Completed
+ORD-1164,18-Oct-2026,Harbour Cafe,Atlantic,Gift Boxes,Coffee Lover Box,2,$38.50,Completed
+ORD-1228,10/04/2026,Riverside Co-op  ,Alberta,PANTRY,Pasta Variety Pack,10,13.20,Completed
+ORD-1087,"Nov 21, 2026",Old Mill Inn,British Columbia,Beverages,Maple Coffee Beans 1kg,17,$24.50,Completed
+ORD-1017,"Jul 25, 2026",Summit Foods,Alberta, beverages ,Maple Coffee Beans 1kg,13,24.50,Completed
+ORD-1124,2026/06/26,North End Grocer  ,Quebec,GIFT BOXES,Holiday Gift Crate,12,$49.00,Pending
+ORD-1028,15-Jan-2026,Old Mill Inn,Atlantic,BEVERAGES,Herbal Tea Sampler,6,14.00,Cancelled
+ORD-1176,2026-01-23,Old Mill Inn,British Columbia,KITCHENWARE,French Press,11,32.00,Completed
+ORD-1077,10/06/2026,Harbour Cafe  ,alberta,Pantry,Maple Syrup 500ml,13,$16.95,Completed
+ORD-1073,"Feb 28, 2026",Summit Foods,Atlantic,Gift Boxes,Holiday Gift Crate,5,CAD 49.00,Completed
+ORD-1042,2026-02-28,Cedar & Pine  ,Atlantic,Bakery,Butter Croissant 4pk,4,8.25,Cancelled
+ORD-1153,07/12/2026,Union Station Kiosk,Quebec,Bakery,Blueberry Muffins 6pk,16,11.00,Completed
+ORD-1090,2026/09/12,Union Station Kiosk,Atlantic,Gift Boxes,Holiday Gift Crate, 5 ,49.00,completed
+ORD-1144,2026/10/03,Summit Foods,british columbia,Bakery,Sourdough Loaf,20,CAD 7.50,Completed
+ORD-1096,"Jan 22, 2026",North End Grocer,Ontario,Gift Boxes,Holiday Gift Crate,11,49.00,Cancelled
+ORD-1170,"Oct 14, 2026",Union Station Kiosk,British Columbia, bakery ,Blueberry Muffins 6pk,17,CAD $11.00,Completed
+ORD-1131,2026/01/14,Old Mill Inn,Ontario, kitchenware ,French Press,9,$32.00,Cancelled
+ORD-1002,"Nov 05, 2026",Lakeside Market,Atlantic, beverages ,Sparkling Water 12pk,7,9.75,Pending
+ORD-1027,27-Apr-2026,Union Station Kiosk,Ontario, bakery ,Sourdough Loaf,7,$7.50,Completed
+ORD-1150,2026/01/09,Harbour Cafe,Atlantic,BAKERY,Sourdough Loaf,3,7.50,Completed
+ORD-1102,"Aug 29, 2026",Cedar & Pine,Alberta,Bakery,Butter Croissant 4pk,19,$8.25,Completed
+ORD-1160,19-Mar-2026,Summit Foods,Atlantic,BEVERAGES,Maple Coffee Beans 1kg, 17 ,CAD 24.50,Completed
+ORD-1212,2026-02-16,Birchwood Bakery,British Columbia,Bakery,Butter Croissant 4pk,13,$8.25,pending
+ORD-1134,11/26/2026,Maple Street Deli,British Columbia, pantry ,Pasta Variety Pack,16,13.20,Completed
+ORD-1174,"Apr 18, 2026",Union Station Kiosk  ,British Columbia,GIFT BOXES,Coffee Lover Box,3,38.50,Completed
+ORD-1078,2026/10/17,Harbour Cafe,Quebec, bakery ,Sourdough Loaf,18,$7.50,Completed
+ORD-1120,2026-10-28,Cedar & Pine,Atlantic,Bakery,Sourdough Loaf,14,$7.50,Pending
+ORD-1056,2026-04-28,Lakeside Market,Quebec,Kitchenware,Ceramic Mug,9,15.00,Cancelled
+ORD-1235,2026-03-18,Riverside Co-op,Atlantic,Bakery,Blueberry Muffins 6pk,19,11.00,Cancelled
+ORD-1118,13-Apr-2026,North End Grocer  ,British Columbia,Bakery,Sourdough Loaf,16,7.50,Completed
+ORD-1090,2026/09/12,Union Station Kiosk,Atlantic,Gift Boxes,Holiday Gift Crate, 5 ,49.00,completed
+ORD-1219,2026/04/01,Cedar & Pine,British Columbia,BAKERY,Blueberry Muffins 6pk,11,11.00,Completed
+ORD-1097,13-Aug-2026,Riverside Co-op  ,British Columbia,Gift Boxes,Holiday Gift Crate,12,$49.00,Completed
+ORD-1109,2026/10/25,Birchwood Bakery,Quebec,Pantry,Maple Syrup 500ml,2,16.95,completed
+ORD-1071,2026-04-23,Lakeside Market  ,Ontario,Bakery,Blueberry Muffins 6pk,9,$11.00,Completed
+ORD-1165,07/23/2026,Lakeside Market,Alberta,Beverages,Herbal Tea Sampler,6,14.00,cancelled
+ORD-1182,2026/08/23,Riverside Co-op,Quebec,KITCHENWARE,Ceramic Mug,10,$15.00,Cancelled
+ORD-1183,"Mar 12, 2026",Riverside Co-op,Quebec,Kitchenware,French Press,14,$32.00,Completed
+ORD-1079,10/04/2026,Lakeside Market,Quebec,PANTRY,Maple Syrup 500ml,4,$16.95,Completed
+ORD-1207,09/10/2026,Harbour Cafe,alberta,BAKERY,Blueberry Muffins 6pk, 18 ,11.00,Completed
+ORD-1156,"Jul 23, 2026",Birchwood Bakery  ,British Columbia,Bakery,Blueberry Muffins 6pk,11,$11.00,Completed
+ORD-1065,2026/03/21,Union Station Kiosk,Ontario,Beverages,Herbal Tea Sampler,9,14.00,Completed
+ORD-1058,2026/06/11,Cedar & Pine,Ontario,Pantry,Wildflower Honey,4,12.40,Completed
+ORD-1229,2026-11-17,Union Station Kiosk,British Columbia, kitchenware ,French Press,7,$32.00,Completed
+ORD-1206,25-Jul-2026,Maple Street Deli,alberta,BEVERAGES,Herbal Tea Sampler,10,$14.00,Completed
+ORD-1154,15-Apr-2026,Harbour Cafe,quebec,PANTRY,Pasta Variety Pack,3,$13.20,Completed
+ORD-1045,31-Oct-2026,Riverside Co-op  ,Quebec,Pantry,Wildflower Honey,8,12.40,Completed
+ORD-1166,2026-06-27,Harbour Cafe,Atlantic,Beverages,Maple Coffee Beans 1kg,14,$24.50,Completed
+ORD-1034,2026-09-23,Birchwood Bakery,Alberta,Gift Boxes,Holiday Gift Crate,18,49.00,Completed
+ORD-1234,2026/02/04,Old Mill Inn,British Columbia,Beverages,Herbal Tea Sampler,18,CAD 14.00,Completed
+ORD-1122,2026-11-06,Old Mill Inn,Atlantic,PANTRY,Pasta Variety Pack,2,$13.20,Completed
+ORD-1003,22-Jun-2026,North End Grocer,Atlantic,Beverages,Maple Coffee Beans 1kg,13,$24.50,Completed
+ORD-1175,25-Jul-2026,Cedar & Pine,Atlantic,Kitchenware,French Press,18,32.00,Completed
+ORD-1197,2026/05/22,Maple Street Deli,British Columbia,Beverages,Maple Coffee Beans 1kg,18,24.50,Cancelled
+ORD-1213,02/22/2026,Old Mill Inn,Alberta,BAKERY,Sourdough Loaf,1,7.50,completed
+ORD-1200,2026-05-27,Summit Foods,Atlantic,Kitchenware,French Press,14,$32.00,Completed
+ORD-1222,2026/03/22,Lakeside Market,Atlantic,Gift Boxes,Coffee Lover Box,11,$38.50,Completed
+ORD-1006,"Jun 16, 2026",Cedar & Pine,Quebec, beverages ,Maple Coffee Beans 1kg,2,24.50,Completed
+ORD-1132,2026-05-05,Old Mill Inn,Alberta,Beverages,Sparkling Water 12pk,4,9.75,Completed
+ORD-1105,"Jun 21, 2026",North End Grocer  ,Quebec,Bakery,Sourdough Loaf,2,$7.50,Completed
+ORD-1167,04/27/2026,North End Grocer  ,alberta,Pantry,Pasta Variety Pack,13,13.20,Completed
+ORD-1069,15-Aug-2026,Cedar & Pine,British Columbia,Pantry,Pasta Variety Pack,10,$13.20,Completed
+ORD-1106,11/08/2026,North End Grocer,Ontario,Kitchenware,French Press,4,32.00,Completed
+ORD-1116,"May 14, 2026",Birchwood Bakery,Quebec, gift boxes ,Holiday Gift Crate,20,$49.00,Completed
+ORD-1114,01/16/2026,Lakeside Market,British Columbia,BAKERY,Blueberry Muffins 6pk,15,CAD 11.00,Completed
+ORD-1110,08/23/2026,Summit Foods,British Columbia,Beverages,Herbal Tea Sampler, 7 ,14.00,Completed
+ORD-1084,2026/07/10,Union Station Kiosk,Ontario,Bakery,Blueberry Muffins 6pk,2,11.00,Cancelled
+ORD-1026,07/31/2026,Cedar & Pine,Ontario, beverages ,Maple Coffee Beans 1kg,11,$24.50,Completed
+ORD-1198,"Jul 20, 2026",Harbour Cafe,Quebec,Pantry,Pasta Variety Pack,2,13.20,Completed
